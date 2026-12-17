@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image-to-Video Generation of Anime/Comics · Chetan Sai Borra</title>
+<meta name="description" content="3D Latent Video Diffusion with Multi-Stage Generative Pipeline">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../freelance.html">Freelance</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn--primary" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap article-page">
+  <p class="back"><a class="ul" href="../projects.html"><svg class="doodle" viewBox="0 0 26 16" aria-hidden="true"><path d="M24 9c-7-2-14-2-21 0"/><path d="M8 3L2 9l6 5"/></svg>All projects</a></p>
+  <div class="article-head">
+    <div>
+      <h1>Image-to-Video Generation of Anime/Comics</h1>
+      <p class="lede">3D Latent Video Diffusion with Multi-Stage Generative Pipeline</p>
+    </div>
+    
+  </div>
+  <div class="article">
+    <div class="prose">
+      <section><h2>Results</h2>
+<p>Original input image and generated video output.</p>
+<p>Original</p>
+<figure class="shot"><video src="../assets/img/projects/video_original.mp4" width="800" height="372" autoplay muted loop playsinline aria-label="Original input"></video></figure>
+<p>Generated</p>
+<figure class="shot"><video src="../assets/img/projects/video_genrated.mp4" width="512" height="320" autoplay muted loop playsinline aria-label="Generated video"></video></figure></section>
+<section><h2>Project Overview</h2>
+<p>Fine-tuned a 3D latent video diffusion model on 400K+ frames, achieving a 71.8% SSIM improvement over baseline interpolation methods. Designed a multi-stage generative pipeline with encoder-decoder networks, RIFE interpolation, and motion-aware conditioning.</p>
+<p>Benchmarked generative quality using FVD and SSIM, surpassing baselines in temporal consistency and visual fidelity.</p></section>
+<section><h2>Key Highlights</h2>
+<ul><li><strong>3D Latent Video Diffusion:</strong> Fine-tuned on 400K+ frames for anime/comics domain</li><li><strong>71.8% SSIM Improvement:</strong> Over baseline interpolation methods</li><li><strong>Multi-Stage Pipeline:</strong> Encoder-decoder networks, RIFE interpolation, motion-aware conditioning</li><li><strong>Benchmarking:</strong> FVD and SSIM evaluation, surpassing SOTA in temporal consistency and visual fidelity</li></ul></section>
+      
+    </div>
+    <aside class="facts sketch">
+<h2>Built with</h2><ul class="tags"><li>Video Diffusion</li><li>Deep Learning</li><li>RIFE</li><li>Encoder-Decoder</li><li>SSIM</li><li>FVD</li><li>Generative AI</li><li>PyTorch</li><li>Computer Vision</li></ul>
+<p class="links"><a class="ul" href="../projects.html">All projects</a></p></aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+<script src="../assets/js/zine.js" defer></script>
+</body>
+</html>

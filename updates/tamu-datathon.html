@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAMU Datathon · Chetan Sai Borra</title>
+<meta name="description" content="TAMU Datathon">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../freelance.html">Freelance</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn--primary" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap article-page">
+  <p class="back"><a class="ul" href="../experience.html#proof"><svg class="doodle" viewBox="0 0 26 16" aria-hidden="true"><path d="M24 9c-7-2-14-2-21 0"/><path d="M8 3L2 9l6 5"/></svg>Awards and credentials</a></p>
+  <div class="article-head has-hero">
+    <div>
+      <h1>TAMU Datathon</h1>
+      
+    </div>
+    <figure class="hero-shot polaroid-ish"><img src="../assets/img/projects/tamu-datathon-team.jpg" width="1400" height="788" loading="lazy" alt="TAMU Datathon Team"></figure>
+  </div>
+  <div class="article">
+    <div class="prose">
+      <section><h2>Achievement: Best Use of MongoDB</h2>
+<p>Won the Best Use of MongoDB award at TAMU Datathon for our project G-3, an intelligent Google Workspace assistant that unifies 20+ Google services into one natural language interface.</p>
+<p>Our use of MongoDB for context management and conversation history enabled the assistant to maintain continuity across sessions, making follow-up questions like "that meeting" or "the document I created" work naturally.</p></section>
+<section><h2>Inspiration</h2>
+<p>We were frustrated by switching between multiple Google apps (Calendar, Gmail, Drive, Maps, etc.) to complete simple tasks. We wanted a single conversational interface that could access all Google services and understand context across them—like asking "How long to my next meeting?" and getting an answer that checks your calendar, calculates travel time, and suggests when to leave—all in one conversation.</p></section>
+<section><h2>What it does</h2>
+<p>G-3 is an intelligent Google Workspace assistant that unifies 20+ Google services into one natural language interface. Users can ask questions or give commands in plain English, and the assistant automatically:</p>
+<ul><li><strong>Manages your schedule:</strong> View, create, edit, and delete calendar events; calculate travel times to meetings</li><li><strong>Handles communications:</strong> Search and read Gmail, find contacts, create Google Meet links</li><li><strong>Creates content:</strong> Generate Google Docs, Slides, and Sheets on the fly</li><li><strong>Organizes work:</strong> Manage Google Tasks, create and search Google Keep notes, find files in Drive</li><li><strong>Provides information:</strong> Search the web, get weather forecasts, find nearby places, check air quality, get timezone info</li><li><strong>Manages forms:</strong> Create Google Forms with questions, edit questions, view responses</li><li><strong>Entertainment:</strong> Search YouTube videos, get video details, access playlists</li></ul>
+<p>The assistant uses MongoDB to remember conversation context, so follow-up questions like "that meeting" or "the document I created" work naturally. It also features voice input (Web Speech API) and text-to-speech output (ElevenLabs) for hands-free interaction.</p></section>
+<section><h2>How we built it</h2>
+<ul><li><strong>Frontend:</strong> React with a chat interface that supports voice input and audio playback</li><li><strong>Backend:</strong> Express.js server with modular service architecture</li><li><strong>AI Engine:</strong> Google Gemini 2.5 Flash with function calling to route queries to the right services</li><li><strong>Context Management:</strong> MongoDB stores conversation history, user context, and preferences to maintain continuity across sessions</li><li><strong>Google APIs Integration:</strong> 20+ service integrations including Calendar, Gmail, Drive, Docs, Sheets, Slides, Maps, Tasks, Contacts, Meet, Keep, Forms, YouTube, Places, Timezone, Weather, Air Quality, and Google Search</li><li><strong>Speech:</strong> ElevenLabs API for natural-sounding text-to-speech responses</li><li><strong>Architecture:</strong> Model Context Protocol (MCP) for structured communication between the AI and services</li><li><strong>Authentication:</strong> OAuth 2.0 for secure Google account access</li></ul></section>
+<section><h2>Accomplishments</h2>
+<ul><li>Best Use of MongoDB Award - Recognized for context management</li><li>Full CRUD operations across all integrated services</li><li>Context-aware conversations powered by MongoDB</li><li>20+ Google service integrations successfully implemented</li><li>Intelligent routing with Gemini function calling</li><li>Complete voice-first experience with Web Speech API and ElevenLabs</li></ul></section>
+      <figure class="shot"><img src="../assets/img/projects/tamu-datathon-mcp-demo.jpg" width="806" height="504" loading="lazy" alt="G-3 Project Demo"></figure><figure class="shot"><img src="../assets/img/projects/tamu-datathon-award-taking.jpg" width="1400" height="788" loading="lazy" alt="Best Use of MongoDB Award"></figure>
+      <section id="datathon-2026"><h2>TAMU Datathon 2026: two prizes</h2>
+<p>We came back to TAMU Datathon in 2026 and left with two prizes.</p></section>
+      <figure class="shot"><img src="../assets/img/datathon-2026/prizes-1.jpg" width="1600" height="1068" loading="lazy" alt="Four teammates in front of the Welcome to TAMU Datathon balloon backdrop, each holding a prize box"></figure>
+      <figure class="shot"><img src="../assets/img/datathon-2026/prizes-2.jpg" width="1600" height="1068" loading="lazy" alt="Four teammates in front of the balloon backdrop holding prizes"></figure>
+      <figure class="shot"><img src="../assets/img/datathon-2026/team-table.jpg" width="1600" height="1068" loading="lazy" alt="The team at their table in the hackathon hall, with the countdown clock on the screen behind"></figure>
+      <figure class="shot"><img src="../assets/img/datathon-2026/team-working.jpg" width="720" height="480" loading="lazy" alt="Three teammates at their laptops during the hackathon, a fourth standing behind them"></figure>
+    </div>
+    <aside class="facts sketch">
+<h2>Built with</h2><ul class="tags"><li>React</li><li>Express.js</li><li>MongoDB</li><li>Google Gemini AI</li><li>Google APIs</li><li>OAuth 2.0</li><li>Web Speech API</li><li>ElevenLabs API</li><li>MCP Protocol</li><li>Function Calling</li><li>Context Management</li><li>Full-Stack Development</li><li>API Integration</li><li>Voice Interfaces</li></ul>
+<p class="links"><a class="ul" href="../experience.html#proof">Awards and credentials</a></p></aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+<script src="../assets/js/zine.js" defer></script>
+</body>
+</html>

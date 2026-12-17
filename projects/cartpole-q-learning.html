@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartpole using Q-learning · Chetan Sai Borra</title>
+<meta name="description" content="Reinforcement Learning Implementation for Cartpole Control">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../freelance.html">Freelance</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn--primary" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap article-page">
+  <p class="back"><a class="ul" href="../projects.html"><svg class="doodle" viewBox="0 0 26 16" aria-hidden="true"><path d="M24 9c-7-2-14-2-21 0"/><path d="M8 3L2 9l6 5"/></svg>All projects</a></p>
+  <div class="article-head has-hero">
+    <div>
+      <h1>Cartpole using Q-learning</h1>
+      <p class="lede">Reinforcement Learning Implementation for Cartpole Control</p>
+    </div>
+    <figure class="hero-shot polaroid-ish"><img src="../assets/img/projects/09.jpg" width="785" height="1020" loading="lazy" alt="Cartpole Q-learning"></figure>
+  </div>
+  <div class="article">
+    <div class="prose">
+      <section><h2>Project Overview</h2>
+<p>The Cartpole Q-learning project demonstrates the application of reinforcement learning to solve a classic control problem. The cartpole (inverted pendulum) is a fundamental benchmark in control theory and reinforcement learning, where an agent must learn to balance a pole on a moving cart by applying forces left or right.</p>
+<p>This project implements Q-learning, a value-based reinforcement learning algorithm, to train an agent that can successfully balance the pole. The implementation includes state discretization, Q-table management, exploration-exploitation strategies, and performance visualization.</p></section>
+<section><h2>Problem Statement</h2>
+<p>The cartpole problem presents several learning challenges:</p>
+<ul><li><strong>Continuous State Space:</strong> Cart position, velocity, pole angle, and angular velocity are continuous</li><li><strong>Discrete Actions:</strong> Only two actions available: push left or push right</li><li><strong>Delayed Rewards:</strong> Agent receives reward only when pole stays balanced</li><li><strong>Exploration vs Exploitation:</strong> Balancing between trying new actions and using learned knowledge</li><li><strong>State Discretization:</strong> Converting continuous states to discrete Q-table indices</li><li><strong>Convergence:</strong> Ensuring the algorithm learns an optimal policy</li></ul></section>
+<section><h2>Solution Approach</h2>
+<p>The project implements Q-learning with the following components:</p>
+<ul><li><strong>State Discretization:</strong> Binning continuous state variables into discrete buckets</li><li><strong>Q-Table:</strong> Multi-dimensional table storing Q-values for state-action pairs</li><li><strong>Epsilon-Greedy Policy:</strong> Exploration strategy with decaying epsilon</li><li><strong>Q-Learning Update:</strong> Temporal difference learning to update Q-values</li><li><strong>Reward Shaping:</strong> Designing reward function for effective learning</li><li><strong>Episode Management:</strong> Training over multiple episodes with reset conditions</li></ul></section>
+<section><h2>Technical Implementation</h2>
+<h3>Q-Learning Algorithm</h3>
+<ul><li><strong>State Space:</strong> [cart_position, cart_velocity, pole_angle, pole_angular_velocity]</li><li><strong>Action Space:</strong> {0: push_left, 1: push_right}</li><li><strong>Q-Table Initialization:</strong> Random or zero initialization</li><li><strong>Q-Update Rule:</strong> Q(s,a) = Q(s,a) + α[r + γ*max(Q(s',a')) - Q(s,a)]</li><li><strong>Learning Rate (α):</strong> Controls update magnitude</li><li><strong>Discount Factor (γ):</strong> Values future rewards</li><li><strong>Epsilon Decay:</strong> Gradually reduces exploration over time</li></ul>
+<h3>Implementation Details</h3>
+<ul><li><strong>Environment:</strong> OpenAI Gym CartPole-v1 or custom implementation</li><li><strong>State Discretization:</strong> Uniform or adaptive binning strategies</li><li><strong>Reward Function:</strong> +1 for each step pole remains balanced</li><li><strong>Episode Termination:</strong> When pole falls or max steps reached</li><li><strong>Training Loop:</strong> Multiple episodes with Q-table updates</li><li><strong>Evaluation:</strong> Testing learned policy without exploration</li><li><strong>Visualization:</strong> Plotting learning curves and episode rewards</li></ul></section>
+      
+    </div>
+    <aside class="facts sketch">
+<h2>Built with</h2><ul class="tags"><li>Reinforcement Learning</li><li>Q-Learning</li><li>Python</li><li>OpenAI Gym</li><li>Markov Decision Process</li><li>Control Theory</li><li>Value Functions</li><li>Exploration Strategies</li><li>State Discretization</li><li>Hyperparameter Tuning</li><li>Data Visualization</li><li>Algorithm Implementation</li></ul>
+<p class="links"><a class="ul" href="https://github.com/Chetansai11/cartpole_Q-learning">Code on GitHub</a></p>
+<p class="links"><a class="ul" href="../projects.html">All projects</a></p></aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+<script src="../assets/js/zine.js" defer></script>
+</body>
+</html>

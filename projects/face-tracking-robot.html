@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face Tracking Robot · Chetan Sai Borra</title>
+<meta name="description" content="Computer Vision, Arduino, Robotics — Real-Time Face Detection and Person Following">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../freelance.html">Freelance</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn--primary" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap article-page">
+  <p class="back"><a class="ul" href="../projects.html"><svg class="doodle" viewBox="0 0 26 16" aria-hidden="true"><path d="M24 9c-7-2-14-2-21 0"/><path d="M8 3L2 9l6 5"/></svg>All projects</a></p>
+  <div class="article-head has-hero">
+    <div>
+      <h1>Face Tracking Robot</h1>
+      <p class="lede">Computer Vision, Arduino, Robotics — Real-Time Face Detection and Person Following</p>
+    </div>
+    <figure class="hero-shot polaroid-ish"><img src="../assets/img/projects/12.jpg" width="697" height="856" loading="lazy" alt="Face Tracking Robot"></figure>
+  </div>
+  <div class="article">
+    <div class="prose">
+      <section><h2>Project Overview</h2>
+<p>Implemented Python-based computer vision algorithms for real-time face detection and tracking, ensuring robust operation under dynamic lighting and motion conditions.</p>
+<p>Built and integrated a 4-wheeled mobile base with microcontroller, enabling autonomous navigation and consistent person-following behavior. Demonstrated perception-to-control integration by synchronizing camera input with actuation commands, showcasing end-to-end robotic autonomy.</p></section>
+<section><h2>Problem Statement</h2>
+<p>Building an autonomous face tracking system involves several challenges:</p>
+<ul><li><strong>Real-time Processing:</strong> Face detection and tracking must operate at video frame rates</li><li><strong>Robust Detection:</strong> Handling varying lighting conditions, angles, and occlusions</li><li><strong>Precise Control:</strong> Smooth and accurate pan-tilt movements to keep face centered</li><li><strong>Robot Navigation:</strong> Coordinating base movement with camera orientation</li><li><strong>System Integration:</strong> Seamless communication between vision, control, and actuation modules</li><li><strong>Latency Management:</strong> Minimizing delay between detection and robot response</li></ul></section>
+<section><h2>Solution Approach</h2>
+<p>The system integrates multiple components:</p>
+<ul><li><strong>Face Detection:</strong> Haar cascades or deep learning-based face detection (MTCNN/YOLO)</li><li><strong>Face Tracking:</strong> Kalman filter for predictive tracking and smooth following</li><li><strong>Pan-Tilt Control:</strong> PID controllers for precise camera positioning</li><li><strong>Robot Base Control:</strong> Differential drive or omnidirectional control for base movement</li><li><strong>ROS2 Architecture:</strong> Modular nodes for vision, control, and actuation</li><li><strong>Coordinate Transformation:</strong> Converting image coordinates to robot frame</li></ul></section>
+<section><h2>Technical Implementation</h2>
+<h3>Hardware Components</h3>
+<ul><li><strong>Robot Base:</strong> 3-wheeled omnidirectional platform with encoders</li><li><strong>Camera System:</strong> USB camera or Raspberry Pi camera module</li><li><strong>Pan-Tilt Mechanism:</strong> Two servo motors for camera orientation</li><li><strong>Computing Unit:</strong> Raspberry Pi or onboard computer for processing</li><li><strong>Motor Controllers:</strong> PWM-based control for smooth movement</li></ul>
+<h3>Software Architecture</h3>
+<ul><li><strong>ROS2 Nodes:</strong> Modular architecture with separate nodes for each component</li><li><strong>Vision Node:</strong> OpenCV-based face detection and tracking</li><li><strong>Control Node:</strong> PID controllers for pan-tilt and base movement</li><li><strong>Actuation Node:</strong> Motor control and servo positioning</li><li><strong>Topic Communication:</strong> Camera images, face coordinates, and control commands</li><li><strong>TF2:</strong> Coordinate frame transformations between camera and robot base</li></ul>
+<h3>Control Algorithms</h3>
+<ul><li><strong>Face Detection:</strong> Haar cascades or deep learning models for robust detection</li><li><strong>Kalman Filtering:</strong> Predictive tracking to handle temporary occlusions</li><li><strong>PID Control:</strong> Proportional-Integral-Derivative controllers for smooth tracking</li><li><strong>Coordinate Mapping:</strong> Image pixel coordinates to pan-tilt angles</li><li><strong>Velocity Control:</strong> Smooth velocity commands for base movement</li></ul></section>
+      
+    </div>
+    <aside class="facts sketch">
+<h2>Built with</h2><ul class="tags"><li>Robotics</li><li>ROS2</li><li>OpenCV</li><li>Computer Vision</li><li>Control Systems</li><li>PID Control</li><li>Face Detection</li><li>Kalman Filter</li><li>Python</li><li>C++</li><li>Embedded Systems</li><li>Sensor Integration</li><li>Real-time Systems</li><li>Motor Control</li></ul>
+<p class="links"><a class="ul" href="https://github.com/Chetansai11/Face-Tracking-Robot">Code on GitHub</a></p>
+<p class="links"><a class="ul" href="../projects.html">All projects</a></p></aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+<script src="../assets/js/zine.js" defer></script>
+</body>
+</html>

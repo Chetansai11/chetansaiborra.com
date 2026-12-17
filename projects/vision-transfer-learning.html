@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision Transfer Learning · Chetan Sai Borra</title>
+<meta name="description" content="DeiT-based Image Classification with Augmentation and Fine-tuning">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../freelance.html">Freelance</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn--primary" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap article-page">
+  <p class="back"><a class="ul" href="../projects.html"><svg class="doodle" viewBox="0 0 26 16" aria-hidden="true"><path d="M24 9c-7-2-14-2-21 0"/><path d="M8 3L2 9l6 5"/></svg>All projects</a></p>
+  <div class="article-head has-hero">
+    <div>
+      <h1>Vision Transfer Learning</h1>
+      <p class="lede">DeiT-based Image Classification with Augmentation and Fine-tuning</p>
+    </div>
+    <figure class="hero-shot polaroid-ish"><img src="../assets/img/projects/10.jpg" width="1080" height="1080" loading="lazy" alt="Vision Transfer Learning"></figure>
+  </div>
+  <div class="article">
+    <div class="prose">
+      <section><h2>Project Overview</h2>
+<p>This project explores the application of Data-efficient Image Transformers (DeiT) for image classification tasks using transfer learning. DeiT represents a breakthrough in vision transformers, achieving competitive performance with CNNs while requiring less data and computational resources. The project demonstrates how to effectively fine-tune pre-trained transformer models for custom classification tasks.</p>
+<p>By leveraging transfer learning with DeiT, we can achieve results on image classification tasks with limited training data, making it particularly valuable for domain-specific applications where large datasets are not available.</p></section>
+<section><h2>Problem Statement</h2>
+<p>Traditional deep learning approaches face several challenges:</p>
+<ul><li><strong>Data Requirements:</strong> Training vision models from scratch requires massive datasets</li><li><strong>Computational Cost:</strong> Training large models is resource-intensive and time-consuming</li><li><strong>Domain Adaptation:</strong> Models trained on general datasets may not perform well on specific domains</li><li><strong>Limited Data Scenarios:</strong> Many real-world applications have limited labeled data</li><li><strong>Model Efficiency:</strong> Balancing accuracy with model size and inference speed</li></ul></section>
+<section><h2>Solution Approach</h2>
+<p>The project implements DeiT-based transfer learning:</p>
+<ul><li><strong>Pre-trained DeiT Models:</strong> Leverage models trained on ImageNet with knowledge distillation</li><li><strong>Fine-tuning Strategy:</strong> Progressive unfreezing and differential learning rates</li><li><strong>Data Augmentation:</strong> Advanced augmentation techniques including MixUp, CutMix, and RandAugment</li><li><strong>Knowledge Distillation:</strong> Utilize teacher-student training paradigm for better performance</li><li><strong>Adaptive Fine-tuning:</strong> Layer-wise learning rate scheduling for optimal adaptation</li><li><strong>Ensemble Methods:</strong> Combine multiple models for improved robustness</li></ul></section>
+<section><h2>Technical Implementation</h2>
+<h3>DeiT Architecture</h3>
+<ul><li><strong>Vision Transformer:</strong> Patch-based image processing with self-attention mechanisms</li><li><strong>Distillation Token:</strong> Learnable token that distills knowledge from teacher CNN</li><li><strong>Multi-head Attention:</strong> Captures long-range dependencies in images</li><li><strong>Position Embeddings:</strong> Encodes spatial information for patch sequences</li><li><strong>Classification Head:</strong> MLP for final class predictions</li></ul>
+<h3>Training Pipeline</h3>
+<ul><li><strong>Data Preparation:</strong> Image preprocessing, normalization, and dataset splitting</li><li><strong>Augmentation:</strong> RandAugment, MixUp, CutMix, and AutoAugment strategies</li><li><strong>Transfer Learning:</strong> Load pre-trained weights and adapt to target domain</li><li><strong>Fine-tuning:</strong> Two-stage training with frozen and unfrozen layers</li><li><strong>Optimization:</strong> AdamW optimizer with cosine annealing schedule</li><li><strong>Regularization:</strong> Dropout, weight decay, and label smoothing</li><li><strong>Evaluation:</strong> Top-1 and Top-5 accuracy, confusion matrix, and per-class metrics</li></ul></section>
+      
+    </div>
+    <aside class="facts sketch">
+<h2>Built with</h2><ul class="tags"><li>Transformers</li><li>DeiT</li><li>Transfer Learning</li><li>PyTorch</li><li>Vision Transformers</li><li>Image Classification</li><li>Fine-tuning</li><li>Data Augmentation</li><li>Knowledge Distillation</li><li>Deep Learning</li><li>Computer Vision</li><li>Python</li><li>Self-Attention</li><li>Model Optimization</li></ul>
+<p class="links"><a class="ul" href="https://github.com/Chetansai11/DeiT_based_Image_Classification">Code on GitHub</a></p>
+<p class="links"><a class="ul" href="../projects.html">All projects</a></p></aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+<script src="../assets/js/zine.js" defer></script>
+</body>
+</html>

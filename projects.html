@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Chetan Sai Borra</title>
+<meta name="description" content="Open-source projects: multi-agent legal intake, network SRE agents, SafeGuard fraud detection, and earlier robotics and vision work.">
+<meta name="theme-color" content="#fbfbf8">
+<meta property="og:title" content="Projects · Chetan Sai Borra">
+<meta property="og:description" content="I build LLM systems that show their sources.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="work.html">Work</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="freelance.html">Freelance</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary" href="assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- projects -->
+  <section class="section wrap page-top" id="projects" aria-labelledby="proj-h">
+    <div class="section-head">
+      <h1 id="proj-h">Things I built on my own</h1>
+      <p>Open source, with code you can read. Each one shows what it produces.</p>
+    </div>
+    <div class="projects">
+      <article class="proj sketch">
+        <div class="art">
+          <svg class="doodle" viewBox="0 0 260 146" role="img" aria-label="Sketch: a chat on the left feeding a live attorney brief with a checklist on the right">
+            <path d="M14 20h86v26H30l-10 10V46h-6z"/><path d="M40 66h84v26h-6v10l-10-10H40z"/><path d="M14 112h70v22H14z"/>
+            <path d="M120 40c14-4 22-2 30 6"/><path d="M144 38l7 8-9 4"/>
+            <path d="M160 14h86v120h-86z"/><path d="M172 34h60M172 52h50"/>
+            <path class="t" d="M172 76l5 5 9-10M172 98l5 5 9-10"/><path d="M194 78h38M194 100h30"/>
+            <path class="p" d="M174 120h8M194 122h34" stroke-dasharray="4 5"/>
+          </svg>
+        </div>
+        <h2>Multi-agent legal intake &amp; audit</h2>
+        <p>A chat assistant that builds a live attorney brief. Auditor, Matcher and Researcher agents run in parallel; a custom MCP server writes the brief.</p>
+        <ul class="tags"><li>FastAPI</li><li>React</li><li>LangChain</li><li>MCP</li></ul>
+        <p class="links"><a class="ul" href="https://github.com/Chetansai11/AI_lawyer">Code on GitHub</a></p>
+      </article>
+      <article class="proj sketch">
+        <div class="art"><img src="assets/img/network-sre-diagram.png" width="1280" height="488" loading="lazy" alt="Architecture diagram: a LangGraph router sends KPI questions to anomaly detection, root-cause, forecasting and reporting agents backed by analytics tools and a vector memory"></div>
+        <h2>Network SRE agents</h2>
+        <p class="figure num"><span class="hl hl--yellow">−35%</span><a class="src" href="#s10" aria-label="Source 10">10</a></p>
+        <p class="cap">detection time with RAG grounding, and +30% monitoring precision</p>
+        <p>Plain-English questions over KPIs from 100+ simulated cell sites. LangGraph agents run root-cause analysis on top of an ensemble anomaly detector, with human approval in Gradio.</p>
+        <ul class="tags"><li>LangGraph</li><li>RAG</li><li>NVIDIA NIM</li><li>Gradio</li></ul>
+        <p class="links"><a class="ul" href="projects/telecom-kpi-anomaly-detection.html">Write-up</a><a class="ul" href="https://github.com/Chetansai11/Telecom_data_anomaly_Agent">Code on GitHub</a></p>
+      </article>
+      <article class="proj sketch">
+        <div class="art">
+          <svg class="doodle" viewBox="0 0 260 146" role="img" aria-label="Sketch: a ROC curve bowing toward the top-left corner, labelled 0.874 AUC">
+            <path d="M30 14v116h214"/>
+            <path d="M30 130L236 18" stroke-dasharray="5 6" opacity=".5"/>
+            <path class="t" d="M30 130c8-60 40-96 110-108 40-6 70-8 96-8"/>
+            <rect class="y" x="128" y="70" width="86" height="26" rx="4"/>
+            <path d="M138 84h0"/>
+            <text x="136" y="89" font-family="Patrick Hand, cursive" font-size="20" fill="#151515" stroke="none">AUC 0.874</text>
+          </svg>
+        </div>
+        <h2>SafeGuard fraud detection &amp; MLOps</h2>
+        <p class="figure num"><span class="hl hl--yellow">0.874</span><a class="src" href="#s11" aria-label="Source 11">11</a></p>
+        <p class="cap">ROC-AUC on future data, focal-loss XGBoost</p>
+        <p>Trained on 1M bank transactions, with a medallion data layout on S3, fairness audits, drift reports and 30 tests in CI.</p>
+        <ul class="tags"><li>AWS</li><li>XGBoost</li><li>MLflow</li><li>Terraform</li></ul>
+        <p class="links"><a class="ul" href="https://github.com/Chetansai11/safeguard-ml-fraud-detection-pipeline">Code on GitHub</a></p>
+      </article>
+    </div>
+
+    <div class="earlier">
+      <h2>Earlier work: robotics, vision and RL</h2>
+      <ul>
+        <li><a class="ul" href="projects/lidar-human-detection-tracking.html">LiDAR human detection and multi-target tracking</a><span>ROS 2</span></li>
+        <li><a class="ul" href="projects/autonomous-navigation-rrt-astar.html">Collision-free navigation with RRT* and A*</a><span>ROS 2</span></li>
+        <li><a class="ul" href="projects/brain-tumor-segmentation.html">Brain tumor segmentation with W-Net</a><span>PyTorch</span></li>
+        <li><a class="ul" href="projects/meal-nutrition-analysis.html">Meal nutrition analysis, multimodal</a><span>PyTorch</span></li>
+        <li><a class="ul" href="projects/vision-transfer-learning.html">Image classification with DeiT</a><span>transfer learning</span></li>
+        <li><a class="ul" href="projects/robust-rl-mixed-autonomy-traffic.html">Robust RL for mixed-autonomy traffic</a><span>PPO, TRPO</span></li>
+        <li><a class="ul" href="projects/image-to-video-generation.html">Image-to-video generation for comics</a><span>diffusion</span></li>
+        <li><a class="ul" href="projects/rag-youtube-long-form-qa.html">Q&amp;A over long YouTube videos</a><span>RAG</span></li>
+        <li><a class="ul" href="projects/cartpole-q-learning.html">CartPole with Q-learning</a><span>RL</span></li>
+        <li><a class="ul" href="projects/face-tracking-robot.html">Face-tracking mobile robot</a><span>Arduino</span></li>
+        <li><a class="ul" href="projects/health-monitoring.html">Health monitoring and stroke prediction</a><span>ESP32</span></li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section class="wrap" aria-labelledby="src-h">
+    <div class="sources sketch">
+      <h2 id="src-h">Sources</h2>
+      <p>Where each numbered figure on this page comes from.</p>
+      <ol>
+        <li id="s10"><span class="src">10</span><span><a class="ul" href="https://github.com/Chetansai11/Telecom_data_anomaly_Agent">Telecom_data_anomaly_Agent</a> on GitHub.</span></li>
+        <li id="s11"><span class="src">11</span><span><a class="ul" href="https://github.com/Chetansai11/safeguard-ml-fraud-detection-pipeline">safeguard-ml-fraud-detection-pipeline</a> on GitHub, NeurIPS 2022 Bank Account Fraud dataset.</span></li>
+      </ol>
+      <p class="legend" aria-label="Colour key">
+        <span><i style="background:var(--yellow)"></i>the result</span>
+        <span><i style="background:var(--teal)"></i>the system or data</span>
+        <span><i style="background:var(--pink)"></i>the source</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+
+<script src="assets/js/zine.js" defer></script>
+</body>
+</html>

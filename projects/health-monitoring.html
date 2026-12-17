@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Monitoring &amp; Heart Stroke Prediction · Chetan Sai Borra</title>
+<meta name="description" content="IoT-based Health Monitoring System with ML Prediction">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ffe14d' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M42 22c-4-4-14-4-18 2s-2 18 6 18c4 0 8-2 12-6' fill='none' stroke='%23151515' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/permanent-marker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/zine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="wobble-2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.6"/></filter>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Chetan <span>Sai</span> Borra</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="doodle" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9c8-1 15 1 22 0M5 16c7 1 14-1 22 0M5 23c8-1 14 1 22 0"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../freelance.html">Freelance</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn--primary" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download><span>Resume</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap article-page">
+  <p class="back"><a class="ul" href="../projects.html"><svg class="doodle" viewBox="0 0 26 16" aria-hidden="true"><path d="M24 9c-7-2-14-2-21 0"/><path d="M8 3L2 9l6 5"/></svg>All projects</a></p>
+  <div class="article-head has-hero">
+    <div>
+      <h1>Health Monitoring &amp; Heart Stroke Prediction</h1>
+      <p class="lede">IoT-based Health Monitoring System with ML Prediction</p>
+    </div>
+    <figure class="hero-shot polaroid-ish"><img src="../assets/img/projects/11.jpg" width="642" height="611" loading="lazy" alt="Health Monitoring"></figure>
+  </div>
+  <div class="article">
+    <div class="prose">
+      <section><h2>Project Overview</h2>
+<p>The Health Monitoring and Heart Stroke Prediction system is an integrated IoT and machine learning solution for continuous health monitoring and early stroke risk detection. The system collects real-time physiological data using ESP32-based sensors, processes it through a machine learning model, and provides actionable health insights and stroke risk predictions.</p>
+<p>This project demonstrates the integration of embedded systems, IoT communication, data processing, and machine learning to create a practical healthcare application that can help in early detection and prevention of cardiovascular events.</p></section>
+<section><h2>Problem Statement</h2>
+<p>Cardiovascular diseases and strokes are leading causes of death worldwide. Key challenges include:</p>
+<ul><li><strong>Early Detection:</strong> Identifying stroke risk factors before symptoms appear</li><li><strong>Continuous Monitoring:</strong> Tracking health metrics in real-time without hospital visits</li><li><strong>Data Integration:</strong> Combining multiple physiological signals for comprehensive analysis</li><li><strong>Predictive Analytics:</strong> Using historical data to predict future health events</li><li><strong>Accessibility:</strong> Making health monitoring affordable and user-friendly</li><li><strong>Real-time Alerts:</strong> Providing immediate warnings for critical health conditions</li></ul></section>
+<section><h2>Solution Approach</h2>
+<p>The system integrates multiple components:</p>
+<ul><li><strong>IoT Sensors:</strong> ESP32 with heart rate, temperature, and blood pressure sensors</li><li><strong>Data Collection:</strong> Continuous monitoring and wireless transmission to cloud/server</li><li><strong>Data Processing:</strong> Signal filtering, feature extraction, and normalization</li><li><strong>Machine Learning Model:</strong> Trained classifier for stroke risk prediction</li><li><strong>Dashboard:</strong> Web or mobile interface for visualization and alerts</li><li><strong>Alert System:</strong> Real-time notifications for abnormal readings</li></ul></section>
+<section><h2>Technical Implementation</h2>
+<h3>Hardware Components</h3>
+<ul><li><strong>ESP32 Microcontroller:</strong> WiFi-enabled processing unit</li><li><strong>Heart Rate Sensor:</strong> Pulse oximeter or ECG sensor</li><li><strong>Temperature Sensor:</strong> Body temperature monitoring</li><li><strong>Blood Pressure Sensor:</strong> Non-invasive BP measurement</li><li><strong>Display Module:</strong> OLED or LCD for local readings</li><li><strong>Power Management:</strong> Battery or USB power supply</li></ul>
+<h3>Software Architecture</h3>
+<ul><li><strong>Embedded Firmware:</strong> Arduino/ESP-IDF for sensor reading and WiFi communication</li><li><strong>Data Transmission:</strong> MQTT or HTTP REST API to cloud/server</li><li><strong>Backend Server:</strong> Flask/Django for data storage and processing</li><li><strong>Database:</strong> SQLite/PostgreSQL for historical data storage</li><li><strong>ML Model:</strong> Scikit-learn or TensorFlow for stroke prediction</li><li><strong>Frontend:</strong> Web dashboard or mobile app for visualization</li></ul>
+<h3>Machine Learning Pipeline</h3>
+<ul><li><strong>Feature Engineering:</strong> Age, gender, BMI, blood pressure, heart rate, glucose, etc.</li><li><strong>Data Preprocessing:</strong> Handling missing values, outlier detection, normalization</li><li><strong>Model Selection:</strong> Random Forest, XGBoost, or Neural Networks</li><li><strong>Training:</strong> Using stroke prediction datasets (e.g., Kaggle datasets)</li><li><strong>Evaluation:</strong> Accuracy, precision, recall, F1-score, and ROC-AUC</li><li><strong>Deployment:</strong> Model serving via API for real-time predictions</li></ul></section>
+      
+    </div>
+    <aside class="facts sketch">
+<h2>Built with</h2><ul class="tags"><li>IoT</li><li>ESP32</li><li>Machine Learning</li><li>Python</li><li>Embedded Systems</li><li>Sensor Integration</li><li>Arduino</li><li>Scikit-learn</li><li>Data Analysis</li><li>Web Development</li><li>MQTT</li><li>Healthcare AI</li><li>Signal Processing</li><li>Cloud Computing</li></ul>
+<p class="links"><a class="ul" href="https://github.com/Chetansai11/Health-Monitoring-and-Heart-Stroke-Prediction">Code on GitHub</a></p>
+<p class="links"><a class="ul" href="../projects.html">All projects</a></p></aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Hiring an AI Engineer? Let's talk</h2>
+      <p class="contact">
+        <a class="ul" href="mailto:chetansai1409@gmail.com">chetansai1409@gmail.com</a>
+        <a class="ul" href="https://www.linkedin.com/in/chetansaiborra">LinkedIn</a>
+        <a class="ul" href="https://github.com/Chetansai11">GitHub</a>
+        <a class="ul" href="../assets/docs/Chetan_Sai_Borra_AI_Engineer.pdf" download>Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="meta">Last updated December 2026 · Houston, TX<br>Drawn by hand, no templates</p>
+  </div>
+</footer>
+<script src="../assets/js/zine.js" defer></script>
+</body>
+</html>
